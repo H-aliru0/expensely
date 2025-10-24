@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EXPENSELY</title>
+  <link rel="stylesheet" href="src/index.css">
+
+</head>
+
+<body>
+
+  <!-- header -->
+  <header>
+    <div class="namely"><img src="/expensely logo.png" alt="" height="80px" width="150px"></div>
+    <!-- <h1 class="io">EXPENSELY</h1> -->
+    <div class="ref">
+      <form action=""> 
+        <input type="search" placeholder="search" class="search">
+      </form>
+
+      <div class="notification">
+      <img src="/bell-image.webp" width="30px" height="30px" style="border-radius:50%;">
+      </div>
+
+    <!-- <a href="about.html">About Us</a> -->
+
+    <div class="profile-toggle">
+      <button>Profile ▼</button>
+      <div class="dropdown-content">
+        <a href="src/settings.html">Settings</a>
+        <a href="src/logout.html"> Log Out</a>
+
+        <!-- <a href="#" id="logoutBtn">Log Out</a> -->
+
+      </div>
+    </div>
+
+    </div>
+  </header>
+
+  <!-- first section -->
+
+  <section class="first-part">
+    <div class="l">
+    <h2>Welcome to your Dashboard</h2>
+      </div>
+
+      <div class="m">
+    <!-- add button -->
+    <button id="add_expense" type="button"><a href="src/add-expense.html" id="btn-link">Add Expense</a></button>
+    </div>
+
+  </section>
+
+
+
+
+  <!-- second section -->
+  <section class="last-part">
+    <div id="P">
+      <div id="w-s">
+        <p>Total Expense:</p>
+        <p>0.00</p>
+      </div>
+      <div id="t-i">
+        <p>Total Income:</p>
+        <p>0.00</p>
+      </div>
+      <div id="balance">
+        <p>Net Balance:</p>
+        <p>0.00</p>
+      </div>
+    </div>
+
+    <!-- expense history -->
+    <div id="expense-history">
+      <div class="monday">
+      <h2>Recent Expenses</h2>
+       <button id="filter" >Filter</button>
+      </div>
+      <table id="expenseHistoryTable">
+        <tr>
+          <th>Date</th>
+          <th>Income/Expense</th>
+          <th>Description</th>
+          <th>Amount</th>
+          <th>Category</th>
+        </tr>
+      </table>
+      <button id="delete-expense" class="delete-btn"><img src="/delete.webp" width="20" height="20"></button>
+    </div>
+  </section>
+
+  <script type="module" src="src/index.js"></script>
+</body>
+
+</html>

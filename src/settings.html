@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Settings</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+
+<body>
+
+    <header>
+        <!-- <h1 class="io">EXPENSELY</h1> -->
+         <div class="namely"><img src="expensely logo.png" alt="" height="80px" width="150px"></div>
+
+        <a href="index.html">Home</a>
+        <!-- <a href="about.html">About Us</a> -->
+        <a href="login.html">Log Out</a>
+    </header>
+
+    <main class="settings-container">
+
+
+        <h1>Profile Settings</h1>
+
+        <!-- Profile Photo Upload -->
+        <section class="profilephoto">
+
+            <h3>Profile Photo</h2>
+                <img src="download (2).jpeg" alt="profile-pic" class="profile-photo">
+        
+            <form id="photoForm">
+                <input type="file"  name="photo" accept="image/*" id="btn-primary">
+                <button type="submit" id="btn-secondary">Upload</button>
+            </form>
+            </section>
+
+
+
+        <!-- File input -->
+
+
+
+        <!-- Password Form -->
+        <section class="password-settings">
+            <h2>Change Password</h2>
+            <form id="passwordForm">
+                <label for="oldPassword">Old Password:</label>
+                <input type="password" id="oldPassword" required>
+
+                <label for="newPassword">New Password:</label>
+                <input type="password" id="newPassword" required>
+
+                <div class="form-buttons">
+                    <button type="submit">Save</button>
+                    <button type="button" onclick="window.location.href='index.html'">Cancel</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <script src="settings.js"></script>
+</body>
+
+</html>
